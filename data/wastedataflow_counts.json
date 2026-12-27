@@ -1,0 +1,44 @@
+[
+  {
+    "year": "2019-20",
+    "download": "wastedataflow_2019-20.csv",
+    "original_rows": 104769,
+    "textile_rows": 5171,
+    "source_url": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2019-20.csv"
+  },
+  {
+    "year": "2020-21",
+    "download": "wastedataflow_2020-21.csv",
+    "original_rows": 98011,
+    "textile_rows": 4380,
+    "source_url": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2020-21.csv"
+  },
+  {
+    "year": "2021-22",
+    "download": "wastedataflow_2021-22.csv",
+    "original_rows": 98004,
+    "textile_rows": 4759,
+    "source_url": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2021-22.csv"
+  },
+  {
+    "year": "2022-23",
+    "download": "wastedataflow_2022-23.csv",
+    "original_rows": 99110,
+    "textile_rows": 4835,
+    "source_url": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2022_23.csv"
+  },
+  {
+    "year": "2023-24",
+    "download": "wastedataflow_2023-24.csv",
+    "original_rows": 95842,
+    "textile_rows": 4527,
+    "source_url": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste+Collection+data+England+2023-24v2.csv"
+  },
+  {
+    "year": "2024-25",
+    "download": "wastedataflow_2024-25.csv",
+    "original_rows": 95776,
+    "textile_rows": 4347,
+    "source_url": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste+Collection+data+England+2024-25.csv"
+  }
+]

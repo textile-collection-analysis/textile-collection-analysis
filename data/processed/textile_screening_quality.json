@@ -1,0 +1,46 @@
+{
+  "totals": {
+    "all_textile_related": 28019,
+    "not_tonnage_measure": 5750,
+    "tonnage_labelled_numeric": 22269,
+    "carpets_outside_fashion_scope": 1116,
+    "fashion_scope_tonnage_candidates": 21153,
+    "possibly_overlapping_rows": 1614
+  },
+  "by_year": {
+    "2019-20": {
+      "not_tonnage_measure": 1031,
+      "fashion_tonnage_candidates": 3939,
+      "possibly_overlapping_rows": 349
+    },
+    "2020-21": {
+      "not_tonnage_measure": 881,
+      "fashion_tonnage_candidates": 3341,
+      "possibly_overlapping_rows": 207
+    },
+    "2021-22": {
+      "not_tonnage_measure": 981,
+      "fashion_tonnage_candidates": 3614,
+      "possibly_overlapping_rows": 275
+    },
+    "2022-23": {
+      "not_tonnage_measure": 1005,
+      "fashion_tonnage_candidates": 3656,
+      "possibly_overlapping_rows": 321
+    },
+    "2023-24": {
+      "not_tonnage_measure": 939,
+      "fashion_tonnage_candidates": 3364,
+      "possibly_overlapping_rows": 279
+    },
+    "2024-25": {
+      "not_tonnage_measure": 913,
+      "fashion_tonnage_candidates": 3239,
+      "possibly_overlapping_rows": 183
+    }
+  },
+  "possibly_overlapping_reporting_groups": 656,
+  "note": "Tonnage rows are identified from the original column label, not from reported_unit (the collector incorrectly sets tonnes for site counts and household counts). Carpets are excluded as outside clothing/footwear scope. Combined textile-and-footwear categories can overlap separately reported textile/footwear categories. Do not sum mixed and separate categories together without reviewing the flags. Q014 and Q016 routes should also be confirmed against DEFRA question definitions before national aggregation. Collection for recycling is not proof of actual recycling. These are not validated firm-to-firm network edges.",
+  "original_input": "data/processed/wastedataflow_textile_records.csv",
+  "screened_output": "data/processed/textile_tonnage_screened.csv"
+}

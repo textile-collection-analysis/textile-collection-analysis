@@ -1,0 +1,4 @@
+﻿reference_year,source_node,target_node,quantity_tonnes,basis,quality_caution
+2021,UK used textiles in general waste,Incineration with energy recovery,597240.0,calculated from WRAP 2021 reported share,physical treatment reported
+2021,UK used textiles in general waste,Landfill,78210.0,calculated from WRAP 2021 reported share,physical treatment reported
+2021,UK used textiles in general waste,Unreported share,35550.0,arithmetic balance,NOT a measured physical destination

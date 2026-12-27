@@ -1,0 +1,37 @@
+{
+  "input_screened_records": 21153,
+  "linked_source_records": 21153,
+  "unlinked_source_records": 0,
+  "site_route_overlap_groups": 677,
+  "duplicate_original_identifier_groups": 0,
+  "rows_for_manual_review": 1513,
+  "provisionally_unambiguous_rows": 19640,
+  "authority_year_route_material_flow_rows": 4787,
+  "by_year": {
+    "2019-20": {
+      "provisionally_unambiguous": 3618,
+      "requires_review": 321
+    },
+    "2020-21": {
+      "provisionally_unambiguous": 3162,
+      "requires_review": 179
+    },
+    "2021-22": {
+      "provisionally_unambiguous": 3367,
+      "requires_review": 247
+    },
+    "2022-23": {
+      "provisionally_unambiguous": 3346,
+      "requires_review": 310
+    },
+    "2023-24": {
+      "provisionally_unambiguous": 3091,
+      "requires_review": 273
+    },
+    "2024-25": {
+      "provisionally_unambiguous": 3056,
+      "requires_review": 183
+    }
+  },
+  "not_final": "Annual route-level subtotals are provisional. Q014 and Q016 remain separate until original DEFRA question definitions and reporting boundaries are checked. Reuse/recycling refers to collection intent, not verified downstream treatment. Excluded ambiguous rows may cause incomplete authority-year coverage. No validated actor-to-actor transfers are provided. Do not sum material categories that overlap or claim a complete UK national total."
+}

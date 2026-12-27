@@ -1,0 +1,48 @@
+{
+  "dataset_status": "analysis_ready_for_scoped_England_household_collection_records_only",
+  "geographical_scope": "England (not whole UK)",
+  "years": [
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25"
+  ],
+  "question_codes": {
+    "Q010": "household_kerbside_LA_contractor",
+    "Q012": "household_kerbside_community_noncontracted",
+    "Q017": "bring_site_LA_contractor",
+    "Q033": "bring_site_voluntary_community"
+  },
+  "source_rows_kept": 11218,
+  "panel_rows": 3592,
+  "reported_route_edge_rows": 3592,
+  "authorities": 297,
+  "authority_year_observations": 1607,
+  "rows_partly_flagged_route_year": 323,
+  "source_rows_excluded_other_question_codes": 8422,
+  "source_review_rows_not_included": 1513,
+  "sources": [
+    "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste+Collection+data+England+2023-24v2.csv",
+    "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste+Collection+data+England+2024-25.csv",
+    "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2019-20.csv",
+    "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2020-21.csv",
+    "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2021-22.csv",
+    "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Waste_collection_and_recycling_England_data_2022_23.csv"
+  ],
+  "checks": {
+    "unique_raw_source_lines": "passed",
+    "nonnegative_quantities": "passed",
+    "record_panel_tonnage_reconciliation": "passed",
+    "panel_edge_weight_reconciliation": "passed"
+  },
+  "limits": [
+    "Not complete UK textile generation/reuse/recycling/disposal material-flow dataset",
+    "Q014/Q016 civic amenity routes withheld pending original reporting boundary checks",
+    "Overlapping material-category reporting groups withheld",
+    "Reported collection for recycling does NOT establish actual recycling",
+    "Routes are reported collection channels, not verified inter-company transfers",
+    "Do not sum categories with different material definitions and do not claim national totals"
+  ]
+}
