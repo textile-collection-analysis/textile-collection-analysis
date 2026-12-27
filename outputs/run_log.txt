@@ -1,0 +1,141 @@
+Python 3.12.16 ; pandas 2.2.3 ; NumPy 2.3.5
+Extracted rows: 28019  | scoped rows: 11218  | scoped aggregated rows: 3592  | local authorities: 297
+Note: raw_csv_line identifies the source-derived textile CSV, not the full annual source CSV line.
+Names with >25% adjacent population shift: ['City of London']
+Annual average of the quarterly prefilled population values; dwelling stock is a separate proxy.
+Observed authority-code-year records: 2231  | authorities: 297
+Primary eligible observations: 1593  | authorities: 283
+Observed four quarters: 1606  | exclusion for review or other eligibility criteria after complete-quarter screen: 13
+Eligible counts by year and Q-code:
+question_number  Q010  Q012  Q017  Q033
+financial_year                         
+2019-20            43    10   165    65
+2020-21            34     3   126    47
+2021-22            46     9   168    61
+2022-23            46    12   163    62
+2023-24            52    13   149    57
+2024-25            48     9   147    58
+financial_year question_number  observations  median_rate
+       2019-20            Q010            43        0.289
+       2019-20            Q012            10        0.303
+       2019-20            Q017           165        0.663
+       2019-20            Q033            65        0.701
+       2020-21            Q010            34        0.237
+       2020-21            Q012             3        0.330
+       2020-21            Q017           126        0.756
+       2020-21            Q033            47        0.522
+       2021-22            Q010            46        0.223
+       2021-22            Q012             9        0.318
+       2021-22            Q017           168        0.583
+       2021-22            Q033            61        0.406
+       2022-23            Q010            46        0.154
+       2022-23            Q012            12        0.275
+       2022-23            Q017           163        0.555
+       2022-23            Q033            62        0.489
+       2023-24            Q010            52        0.128
+       2023-24            Q012            13        0.298
+       2023-24            Q017           149        0.515
+       2023-24            Q033            57        0.767
+       2024-25            Q010            48        0.128
+       2024-25            Q012             9        0.221
+       2024-25            Q017           147        0.535
+       2024-25            Q033            58        0.861
+Observed selected reported collection tonnes by year (not England totals):
+financial_year
+2019-20    42868.16
+2020-21    32964.70
+2021-22    36477.18
+2022-23    36410.26
+2023-24    36486.51
+2024-25    40505.26
+Primary model: {'N': 1546, 'authorities': 261, 'authority_code_series': 344, 'within_R2': 0.03267785485518837, 'remaining_df': 1192, 'rank': 10, 'residual_median': 0.00044788798041088887, 'residual_abs_p95': 0.5199627496193572, 'max_abs_cluster_score': 3.349913592769541}
+H1 joint year-related terms: (5.0825587874738565, 10, 260, 8.964912840270029e-07)  | H3 route-by-year terms: (1.7751337286826483, 5, 260, 0.11826915579429546)
+          term  estimate  cluster_se       t      p  ci_low  ci_high
+  year_2020-21   -0.1393      0.0432 -3.2231 0.0014 -0.2244  -0.0542
+kerb_x_2020-21    0.1291      0.0589  2.1907 0.0294  0.0131   0.2451
+  year_2021-22   -0.0736      0.0293 -2.5105 0.0127 -0.1313  -0.0159
+kerb_x_2021-22    0.0060      0.0517  0.1163 0.9075 -0.0957   0.1078
+  year_2022-23   -0.1203      0.0385 -3.1225 0.0020 -0.1962  -0.0445
+kerb_x_2022-23    0.0020      0.0582  0.0343 0.9727 -0.1127   0.1167
+  year_2023-24   -0.1331      0.0398 -3.3445 0.0009 -0.2115  -0.0547
+kerb_x_2023-24    0.0314      0.0676  0.4651 0.6422 -0.1016   0.1645
+  year_2024-25   -0.0485      0.0431 -1.1244 0.2619 -0.1333   0.0364
+kerb_x_2024-25   -0.0104      0.0874 -0.1189 0.9055 -0.1825   0.1618
+H2 paired: {'analysis': 'Primary matched within operator', 'hypothesis': 'H2', 'test': 'Wilcoxon signed-rank', 'statistic': 113.0, 'p_value': 1.5598637901348411e-06, 'observations': 130, 'authorities': 44, 'mean_difference': -0.5774753283349154, 'median_difference': -0.3003223386854451, 'median_bootstrap_ci_low': -0.6920806288884351, 'median_bootstrap_ci_high': -0.19826156983919968, 'sign_test_p': 2.5448598648836196e-05, 'positive_authorities': 8, 'negative_authorities': 36}
+Matched authority-year-operator pairs by type: {'LA/contractor': 121, 'Voluntary/community': 9}
+Distribution diagnostics (reported intensity):
+question_number   n  minimum  median   mean  maximum   skew    p95    p99
+           Q010 269   0.0062  0.1757 0.2982   1.5998 1.9814 1.2056 1.4526
+           Q012  56   0.0021  0.2792 0.5186   2.0189 1.2794 1.5782 1.9957
+           Q017 918   0.0013  0.6133 0.8097   4.3118 1.2006 2.1581 3.0309
+           Q033 350   0.0009  0.6382 0.8444   7.6746 2.5989 2.3160 3.3315
+                           analysis hypothesis                        test  observations  authorities  statistic  p_value
+Primary population-normalised model         H1 cluster-robust joint Wald F          1546          261    5.08256  0.00000
+Primary population-normalised model         H3 cluster-robust joint Wald F          1546          261    1.77513  0.11827
+    Primary matched within operator         H2        Wilcoxon signed-rank           130           44  113.00000  0.00000
+           Contractor matched pairs         H2        Wilcoxon signed-rank           121           40   52.00000  0.00000
+       Dwelling-stock normalisation         H1 cluster-robust joint Wald F          1546          261    5.68647  0.00000
+       Dwelling-stock normalisation         H3 cluster-robust joint Wald F          1546          261    2.12305  0.06311
+   Operator-specific yearly effects         H1 cluster-robust joint Wald F          1546          261    4.34020  0.00000
+   Operator-specific yearly effects         H3 cluster-robust joint Wald F          1546          261    1.09555  0.36324
+          LA/contractor routes only         H1 cluster-robust joint Wald F          1158          217    5.11231  0.00000
+          LA/contractor routes only         H3 cluster-robust joint Wald F          1158          217    1.37297  0.23557
+             Exploratory log1p rate         H1 cluster-robust joint Wald F          1546          261    5.28406  0.00000
+             Exploratory log1p rate         H3 cluster-robust joint Wald F          1546          261    1.26210  0.28074
+  Q010 balanced six-year comparison         H1                    Friedman            90           15   18.27619  0.00262
+  Q017 balanced six-year comparison         H1                    Friedman           480           80   17.02857  0.00445
+Four figures saved. No figure represents confirmed recycling or national totals.
+{
+  "source_rows": 28019,
+  "scoped_rows": 11218,
+  "scoped_aggregated_rows": 3592,
+  "observed_collection_authority_code_years": 2231,
+  "eligible_annual_observations": 1593,
+  "eligible_authorities": 283,
+  "boundary_warning_names": [
+    "City of London"
+  ],
+  "primary_fixed_effects": {
+    "N": 1546,
+    "authorities": 261,
+    "authority_code_series": 344,
+    "within_R2": 0.03267785485518837,
+    "remaining_df": 1192,
+    "rank": 10,
+    "residual_median": 0.00044788798041088887,
+    "residual_abs_p95": 0.5199627496193572,
+    "max_abs_cluster_score": 3.349913592769541
+  },
+  "H1": {
+    "F": 5.0825587874738565,
+    "df1": 10,
+    "df2": 260,
+    "p": 8.964912840270029e-07
+  },
+  "H2": {
+    "analysis": "Primary matched within operator",
+    "hypothesis": "H2",
+    "test": "Wilcoxon signed-rank",
+    "statistic": 113.0,
+    "p_value": 1.5598637901348411e-06,
+    "observations": 130,
+    "authorities": 44,
+    "mean_difference": -0.5774753283349154,
+    "median_difference": -0.3003223386854451,
+    "median_bootstrap_ci_low": -0.6920806288884351,
+    "median_bootstrap_ci_high": -0.19826156983919968,
+    "sign_test_p": 2.5448598648836196e-05,
+    "positive_authorities": 8,
+    "negative_authorities": 36
+  },
+  "H3": {
+    "F": 1.7751337286826483,
+    "df1": 5,
+    "df2": 260,
+    "p": 0.11826915579429546
+  },
+  "matched_pairs_by_operator": {
+    "LA/contractor": 121,
+    "Voluntary/community": 9
+  }
+}
